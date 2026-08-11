@@ -1,0 +1,19 @@
+{
+  "name": "codics",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @codics/web dev",
+    "dev:web": "pnpm --filter @codics/web dev",
+    "dev:server": "cd server && go run .",
+    "build": "pnpm --filter @codics/web build",
+    "build:web": "pnpm --filter @codics/web build",
+    "preview": "pnpm --filter @codics/web preview",
+    "generate-routes": "pnpm --filter @codics/web generate-routes",
+    "format": "pnpm --filter @codics/web format",
+    "lint": "pnpm --filter @codics/web lint",
+    "check": "pnpm --filter @codics/web check"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
